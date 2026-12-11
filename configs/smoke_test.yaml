@@ -1,0 +1,24 @@
+# Minimal configuration for verifying the pipeline end-to-end (NOT a research run).
+name: smoke_test
+description: Pipeline verification with a tiny budget. Results are not scientifically meaningful.
+master_seed: 7
+seeds: [0, 1]
+agents: [A, B, C]
+total_timesteps: 4096
+eval_freq: 2048
+checkpoint_freq: 4096
+n_workers: 3
+ppo:
+  n_steps: 128
+  n_envs: 4
+  batch_size: 128
+evaluation:
+  n_validation_maps: 10
+  n_train_dist_maps: 10
+  n_test_maps: 20
+  n_maps_per_condition: 10
+  density_shift: [0.20, 0.40]
+  size_shift: [8, 12]
+curriculum:
+  min_episodes_per_level: 10
+  window: 10

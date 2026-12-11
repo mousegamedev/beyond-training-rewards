@@ -1,0 +1,15 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.claude/
+
+# Experiment outputs: keep only the main experiment's lightweight artifacts
+experiments/*
+!experiments/rl_generalization_main/
+experiments/rl_generalization_main/runs/*/checkpoints/
+experiments/rl_generalization_main/runs/*/tensorboard/
+experiments/rl_generalization_main/runs/*/model_best_val.zip
+experiments/rl_generalization_main/results/custom_evals/
+experiments/rl_generalization_main/*.log

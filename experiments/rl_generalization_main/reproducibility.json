@@ -1,0 +1,28 @@
+{
+  "created": "2026-12-11T14:05:38",
+  "config_hash": "0499d5bcaca3",
+  "master_seed": 2026,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "ppo_seed_rule": "ppo_seed = derive_seed(master_seed, 'train', seed_index) - shared by A/B/C for the same index",
+  "python": "3.13.4 (tags/v3.13.4:8a526ec, Jun  3 2025, 17:46:04) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "AMD64 Family 23 Model 96 Stepping 1, AuthenticAMD",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "torch": "2.15.0+cpu",
+    "gymnasium": "1.4.0",
+    "stable_baselines3": "2.9.2",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "torch_threads_per_run": 1,
+  "command": "experiment_manager.py run --config configs/example_experiment.yaml --root experiments --exp-dir experiments/rl_generalization_main",
+  "note": "Bitwise reproducibility of PyTorch training is only guaranteed on the same hardware/software stack."
+}

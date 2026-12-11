@@ -1,0 +1,5 @@
+timestep,from_level,to_level,level_name,reason,rolling_success,episodes_at_level
+0,,0,L0-empty-short,initial,,0
+38008,0.0,1,L1-sparse,performance: rolling success 0.800 >= 0.8 over last 100 episodes,0.8,724
+43616,1.0,2,L2-medium,performance: rolling success 0.940 >= 0.8 over last 100 episodes,0.94,201
+49240,2.0,3,L3-target,performance: rolling success 0.870 >= 0.8 over last 100 episodes,0.87,200

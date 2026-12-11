@@ -1,0 +1,32 @@
+{
+  "agent_type": "A",
+  "seed": 472846010,
+  "requested_timesteps": 300000,
+  "actual_timesteps": 301056,
+  "wall_time_s": 5393.43,
+  "n_training_episodes": 72568,
+  "n_unique_training_maps": 1,
+  "heldout_overlap_count": 0,
+  "best_val_success_rate": 0.08,
+  "final_val_success_rate": 0.02,
+  "final_curriculum_level": null,
+  "hyperparameters": {
+    "learning_rate": 0.0003,
+    "n_steps": 256,
+    "batch_size": 256,
+    "n_epochs": 4,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_range": 0.2,
+    "ent_coef": 0.01,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "n_envs": 8,
+    "features_dim": 128,
+    "net_arch": [
+      64
+    ]
+  },
+  "fixed_map_hash": "84fc67dc58d85c58",
+  "seed_index": 2
+}

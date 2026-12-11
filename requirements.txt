@@ -1,0 +1,13 @@
+# Python 3.12+
+gymnasium>=1.0
+stable-baselines3>=2.3
+torch>=2.2          # CPU build is sufficient: pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+matplotlib>=3.8
+seaborn>=0.13
+streamlit>=1.40
+tensorboard>=2.15
+pyyaml>=6.0
+pytest>=8.0
